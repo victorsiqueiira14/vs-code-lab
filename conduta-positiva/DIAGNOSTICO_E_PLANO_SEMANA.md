@@ -51,7 +51,7 @@ mas o material continua espalhado em pastas antigas e duplicado.
 
 - A pasta **"Conduta Positiva RG - CNH - CPF"** e o arquivo **"Dados de Integrantes - RESTRITO"**
   (2 cópias) **não foram abertos** por mim. O TXT já está em `07 - Documentação Restrita`, mas a
-  pasta de RG/CNH/CPF está fora dela (na Documentação Gravity 2024). Recomendo: mover para a pasta
+  pasta de RG/CNH/CPF está fora dela, em outra pasta do Drive. Recomendo: mover para a pasta
   restrita, apagar a cópia extra e conferir que nenhum link está público.
 
 ## 2. Ouro no acervo (prioridade para virar conteúdo)
